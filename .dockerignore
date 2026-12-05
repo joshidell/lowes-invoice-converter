@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+data/
+out/
+secrets/
+*.token
+*.key
+*.crt
+*.pem
+app/template/
+.env.*
+!.env.example

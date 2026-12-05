@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lowe's Invoice Converter</title>
+  <link rel="stylesheet" href="/static/app.css?v=31">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/" aria-label="Lowe's Invoice Converter, back to files">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#2a3958"/>
+        <text x="32" y="39" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">INV</text>
+      </svg>
+      <div>
+        <h1>Invoice Converter</h1>
+        <p>Lowe's export to import workbook</p>
+      </div>
+    </a>
+    <nav>
+      <a href="#/" data-page="files">Files</a>
+      <a href="#/" data-page="code" data-step="code">Invoices</a>
+      <a href="#/links" data-page="links">Account links</a>
+      <a href="#/" data-page="pay" data-step="pay">Pay</a>
+      <a href="#/" data-page="export" data-step="export">Export</a>
+    </nav>
+    <div class="top-actions">
+      <span id="save-state" class="save-state">Saved</span>
+      <button id="save" type="button">Save</button>
+      <button id="clear-cache" type="button">Clear site cache</button>
+      <button id="refresh-lookup" type="button" hidden>Refresh projects</button>
+    </div>
+  </header>
+  <p id="notice" class="notice" hidden></p>
+  <main id="main"></main>
+  <script src="/static/app.js?v=31"></script>
+</body>
+</html>
